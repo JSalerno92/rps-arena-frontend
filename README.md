@@ -56,12 +56,12 @@ The frontend includes 36 automated unit and integration tests using Vitest and R
 
 ### Coverage
 
-| Metric | Coverage | Required threshold |
-| --- | ---: | ---: |
-| Statements | 90.11% | 85% |
-| Branches | 88.88% | 85% |
-| Functions | 89.18% | 85% |
-| Lines | 91.02% | 85% |
+| Metric     | Coverage | Required threshold |
+| ---------- | -------: | -----------------: |
+| Statements |   90.11% |                85% |
+| Branches   |   88.88% |                85% |
+| Functions  |   89.18% |                85% |
+| Lines      |   91.02% |                85% |
 
 All global coverage thresholds are satisfied.
 
