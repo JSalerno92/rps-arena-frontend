@@ -1,0 +1,33 @@
+.arena {
+  background: radial-gradient(
+    ellipse at top,
+    color-mix(in srgb, var(--accent) 15%, var(--panel)),
+    var(--panel) 70%
+  );
+}
+.moves button {
+  min-height: 110px;
+  background: var(--bg);
+}
+.score {
+  border-top: 3px solid var(--accent);
+}
+.resolution {
+  color: var(--accent);
+  font-weight: 700;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .resolution {
+    animation: reveal 0.3s ease-out;
+  }
+  @keyframes reveal {
+    from {
+      opacity: 0;
+      transform: translateY(5px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+}
